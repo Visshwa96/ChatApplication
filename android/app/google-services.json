@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "890381107362",
+    "project_id": "chatflutter-afaba",
+    "storage_bucket": "chatflutter-afaba.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:890381107362:android:c929e6705bd9ac773597fb",
+        "android_client_info": {
+          "package_name": "com.example.chatfirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDmJhvjRWLYT0fcoXx5FawxbGe6APMGRM8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
